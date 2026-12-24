@@ -13,3 +13,4 @@ Toshiba@DESKTOP-R60LSV4 MINGW64 ~/Desktop/ESAIP/devOps/TP-05/demo-git-totov (mai
 $ git branch -vv  
 * main ce53703 [origin/main] chore: ajouter le .gitignore
   ```
+- Écart - je note que origin/main est l'idée que mon laptop a du main sur GitHub - mais ce n'est pas vraiment le main de GitHub. Mais maintenant, ils sont appariés.
